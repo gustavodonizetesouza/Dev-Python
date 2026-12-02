@@ -1,0 +1,28 @@
+DIAGNÓSTICO — Analisador de NF-e
+Gerado em 01/12/2026 08:07:28
+
+== ORIGEM DOS ARQUIVOS ==
+Campo de pasta: C:/Dev/Dev-Python/10_analisador_nfe/XMLs
+Situação: pasta válida.
+XMLs encontrados: 74
+XMLs encontrados: 74
+
+== BANCO LOCAL ==
+Arquivo: C:\Dev\Dev-Python\10_analisador_nfe\dados\cache_nfe.sqlite3
+Notas na tabela 'notas': 74
+Registros na tabela 'itens': 360
+Por status: {'Autorizada': 74}
+Por tipo de operação (0=entrada, 1=saída): {1: 74}
+
+== FILTRO ATUAL ==
+Filtros: {'ano': None, 'mes': None, 'tipo': 0, 'incluir_canceladas': False}
+Notas após filtro: 0
+Valor total após filtro: R$ 0,00
+
+== AMBIENTE ==
+Python: 3.14.4
+PySide6: 6.11.2
+pandas: 3.0.6
+analyzer.py com invalidar_cache: False
+Sistema: Windows-11-10.0.26200-SP0
+Log: C:\Dev\Dev-Python\10_analisador_nfe\dados\app.log

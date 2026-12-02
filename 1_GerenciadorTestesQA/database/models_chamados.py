@@ -6,12 +6,23 @@ Convenções do projeto:
 - Cálculo de SLA em tempo real + snapshot dos prazos na abertura;
 - Histórico é APPEND-ONLY: nunca UPDATE, nunca DELETE;
 - Códigos gerados (CHM-0001, KB-0001) com padding de 4 dígitos;
-- IDs obtidos via cur.lastrowid — o _CursorCompat do connection.py
-  captura o IDENTITY automaticamente (OUTPUT INSERTED.id no SQL Server).
+- IDs obtidos via cur.lastrowid — o _CursorCompat do connection.py captura
+  o IDENTITY automaticamente (OUTPUT INSERTED.id no SQL Server).
+
+REGRA ÚNICA DE SLA ATRASADO (usada no grid E nos KPIs):
+  atrasado = status NÃO terminal ('Resolvido','Encerrado')
+             E resolvido_em IS NULL
+             E encerrado_em IS NULL
+             E prazo_resolucao < agora
+  Chamado encerrado NUNCA conta como SLA atrasado, inclusive quando
+  encerrado diretamente de 'Aberto' (resolvido_em fica NULL).
 """
 from datetime import datetime, timedelta
 
 from .connection import Database
+
+
+_STATUS_TERMINAIS = ("resolvido", "encerrado")
 
 
 def _agora():
@@ -246,16 +257,29 @@ class ChamadoRepositorio:
 
     @staticmethod
     def _sla_atrasado(row):
-        """True se não resolvido e já passou do prazo de resolução."""
+        """True somente se o chamado está EM ABERTO e passou do prazo.
+
+        Regra blindada:
+          - status terminal (case-insensitive, com strip) → NUNCA atrasado;
+          - resolvido_em preenchido → NUNCA atrasado;
+          - encerrado_em preenchido → NUNCA atrasado;
+          - sem prazo_resolucao → NUNCA atrasado;
+          - caso contrário: atrasado se agora > prazo_resolucao.
+        """
         if not row:
             return False
+        status = str(row.get("status") or "").strip().lower()
+        if status in _STATUS_TERMINAIS:
+            return False
         if row.get("resolvido_em"):
+            return False
+        if row.get("encerrado_em"):
             return False
         prazo = row.get("prazo_resolucao")
         if not prazo:
             return False
         try:
-            return datetime.now() > datetime.strptime(prazo, "%Y-%m-%d %H:%M:%S")
+            return datetime.now() > datetime.strptime(str(prazo), "%Y-%m-%d %H:%M:%S")
         except (ValueError, TypeError):
             return False
 
@@ -321,8 +345,7 @@ class ChamadoRepositorio:
         falhar, o chamado é desfeito (rollback) — nunca fica chamado órfão.
         """
         prioridade = dados.get("prioridade", "Media")
-        prazo_resp, prazo_reso = ChamadoRepositorio._prazos_por_prioridade(
-            prioridade)
+        prazo_resp, prazo_reso = ChamadoRepositorio._prazos_por_prioridade(prioridade)
         codigo = ChamadoRepositorio._proximo_codigo()
         agora = _agora()
         status_inicial = dados.get("status", "Aberto")
@@ -377,8 +400,7 @@ class ChamadoRepositorio:
             return False, "Chamado não encontrado."
         novo_status = dados.get("status", atual.get("status"))
         if novo_status != atual.get("status"):
-            permitidos = ChamadoRepositorio._TRANSICOES.get(
-                atual["status"], set())
+            permitidos = ChamadoRepositorio._TRANSICOES.get(atual["status"], set())
             if novo_status not in permitidos:
                 return False, (
                     f"Transição inválida: '{atual['status']}' → '{novo_status}'.\n"
@@ -411,7 +433,12 @@ class ChamadoRepositorio:
 
     @staticmethod
     def mudar_status(chamado_id, novo_status, autor_login=None, comentario=None):
-        """Troca de status com validação de transição e log no histórico."""
+        """Troca de status com validação de transição e log no histórico.
+
+        Ao encerrar, preenche encerrado_em. Se resolvido_em estiver vazio
+        (encerramento direto Aberto → Encerrado), também preenche —
+        mantém o MTTR calculável e o SLA consistente.
+        """
         atual = ChamadoRepositorio.obter(chamado_id)
         if not atual:
             return False, "Chamado não encontrado."
@@ -421,20 +448,25 @@ class ChamadoRepositorio:
                 f"Transição inválida: '{atual['status']}' → '{novo_status}'. "
                 f"Permitidos a partir de '{atual['status']}': "
                 f"{', '.join(sorted(permitidos)) or 'nenhum'}.")
+        agora = _agora()
         campos_extra = ""
         params_extra = []
         if novo_status == "Resolvido" and not atual.get("resolvido_em"):
             campos_extra += ", resolvido_em=?"
-            params_extra.append(_agora())
-        if novo_status == "Encerrado" and not atual.get("encerrado_em"):
-            campos_extra += ", encerrado_em=?"
-            params_extra.append(_agora())
+            params_extra.append(agora)
+        if novo_status == "Encerrado":
+            if not atual.get("encerrado_em"):
+                campos_extra += ", encerrado_em=?"
+                params_extra.append(agora)
+            if not atual.get("resolvido_em"):
+                campos_extra += ", resolvido_em=?"
+                params_extra.append(agora)
         conn = Database.get_connection()
         cur = conn.cursor()
         cur.execute(f"""
             UPDATE chamados SET status=?{campos_extra}, atualizado_em=?
             WHERE id=?
-        """, [novo_status] + params_extra + [_agora(), chamado_id])
+        """, [novo_status] + params_extra + [agora, chamado_id])
         conn.commit()
         conn.close()
         ChamadoHistoricoRepositorio.registrar(
@@ -503,10 +535,36 @@ class ChamadoRepositorio:
         conn.commit()
         conn.close()
 
+    # ---------- Consistência de dados ----------
+    @staticmethod
+    def corrigir_encerrados_sem_resolucao():
+        """Preenche resolvido_em em chamados encerrados que ficaram NULL.
+
+        Dados legados (encerrados antes desta versão) podem ter
+        resolvido_em = NULL. Copia encerrado_em (ou agora, se ambos vazios).
+        Retorna o número de registros corrigidos.
+        """
+        conn = Database.get_connection()
+        cur = conn.cursor()
+        cur.execute("""
+            UPDATE chamados
+               SET resolvido_em = COALESCE(encerrado_em, ?)
+             WHERE status = 'Encerrado'
+               AND (resolvido_em IS NULL OR resolvido_em = '')
+        """, (_agora(),))
+        corrigidos = cur.rowcount
+        conn.commit()
+        conn.close()
+        return corrigidos
+
     # ---------- KPIs / Dashboard ----------
     @staticmethod
     def kpis():
-        """KPIs gerais do módulo de chamados."""
+        """KPIs do módulo. SLA atrasado usa a MESMA regra do grid.
+
+        Filtragem 100% em Python via _sla_atrasado: grid e KPIs nunca
+        divergem, independente de capitalização/espaço no status.
+        """
         conn = Database.get_connection()
         cur = conn.cursor()
         cur.execute("""
@@ -524,21 +582,15 @@ class ChamadoRepositorio:
         for k in ("total", "abertos", "atendimento", "aguardando",
                   "resolvidos", "encerrados"):
             d[k] = d.get(k) or 0
+
         cur.execute("""
-            SELECT prazo_resolucao FROM chamados
-            WHERE status NOT IN ('Resolvido','Encerrado')
-              AND resolvido_em IS NULL
+            SELECT status, prazo_resolucao, resolvido_em, encerrado_em
+              FROM chamados
         """)
         atrasados = 0
         for r in cur.fetchall():
-            prazo = dict(r).get("prazo_resolucao")
-            if not prazo:
-                continue
-            try:
-                if datetime.now() > datetime.strptime(prazo, "%Y-%m-%d %H:%M:%S"):
-                    atrasados += 1
-            except (ValueError, TypeError):
-                pass
+            if ChamadoRepositorio._sla_atrasado(dict(r)):
+                atrasados += 1
         conn.close()
         d["sla_atrasado"] = atrasados
         return d

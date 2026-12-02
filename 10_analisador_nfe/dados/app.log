@@ -1,0 +1,90 @@
+01/12/2026 08:02:51 | INFO    | ======================================================================
+01/12/2026 08:02:51 | INFO    | Aplicação iniciada | Python 3.14.4 | PySide6 6.11.2 | pandas 3.0.6
+01/12/2026 08:02:51 | INFO    | analyzer.py com invalidar_cache: False
+01/12/2026 08:02:51 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 0, 'incluir_canceladas': False} | notas filtradas=0 | total no banco=74
+01/12/2026 08:02:55 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=74
+01/12/2026 08:02:55 | INFO    | Sincronização concluída em 0.03s | arquivos=74 novos=0 atualizados=0 sem_alteracao=74 eventos=0 ignorados=0 erros=0
+01/12/2026 08:02:55 | WARNING | analyzer.py sem 'invalidar_cache'. Atualize o core/analyzer.py ou os dados podem ficar defasados após a sincronização.
+01/12/2026 08:02:55 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 0, 'incluir_canceladas': False} | notas filtradas=0 | total no banco=74
+01/12/2026 08:05:12 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=74
+01/12/2026 08:05:12 | INFO    | Sincronização concluída em 0.02s | arquivos=74 novos=0 atualizados=0 sem_alteracao=74 eventos=0 ignorados=0 erros=0
+01/12/2026 08:05:12 | WARNING | analyzer.py sem 'invalidar_cache'. Atualize o core/analyzer.py ou os dados podem ficar defasados após a sincronização.
+01/12/2026 08:05:12 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 0, 'incluir_canceladas': False} | notas filtradas=0 | total no banco=74
+01/12/2026 08:05:14 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=74
+01/12/2026 08:05:14 | INFO    | Sincronização concluída em 0.02s | arquivos=74 novos=0 atualizados=0 sem_alteracao=74 eventos=0 ignorados=0 erros=0
+01/12/2026 08:05:14 | WARNING | analyzer.py sem 'invalidar_cache'. Atualize o core/analyzer.py ou os dados podem ficar defasados após a sincronização.
+01/12/2026 08:05:14 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 0, 'incluir_canceladas': False} | notas filtradas=0 | total no banco=74
+01/12/2026 08:05:23 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=74
+01/12/2026 08:05:23 | INFO    | Sincronização concluída em 0.03s | arquivos=74 novos=0 atualizados=0 sem_alteracao=74 eventos=0 ignorados=0 erros=0
+01/12/2026 08:05:23 | WARNING | analyzer.py sem 'invalidar_cache'. Atualize o core/analyzer.py ou os dados podem ficar defasados após a sincronização.
+01/12/2026 08:05:23 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 0, 'incluir_canceladas': False} | notas filtradas=0 | total no banco=74
+01/12/2026 08:05:24 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=74
+01/12/2026 08:05:24 | INFO    | Sincronização concluída em 0.02s | arquivos=74 novos=0 atualizados=0 sem_alteracao=74 eventos=0 ignorados=0 erros=0
+01/12/2026 08:05:24 | WARNING | analyzer.py sem 'invalidar_cache'. Atualize o core/analyzer.py ou os dados podem ficar defasados após a sincronização.
+01/12/2026 08:05:24 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 0, 'incluir_canceladas': False} | notas filtradas=0 | total no banco=74
+01/12/2026 08:05:24 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=74
+01/12/2026 08:05:24 | INFO    | Sincronização concluída em 0.02s | arquivos=74 novos=0 atualizados=0 sem_alteracao=74 eventos=0 ignorados=0 erros=0
+01/12/2026 08:05:24 | WARNING | analyzer.py sem 'invalidar_cache'. Atualize o core/analyzer.py ou os dados podem ficar defasados após a sincronização.
+01/12/2026 08:05:24 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 0, 'incluir_canceladas': False} | notas filtradas=0 | total no banco=74
+01/12/2026 08:05:58 | INFO    | Pasta selecionada: C:/Dev/Dev-Python/10_analisador_nfe/XMLs
+01/12/2026 08:06:00 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=74
+01/12/2026 08:06:00 | INFO    | Sincronização concluída em 0.02s | arquivos=74 novos=0 atualizados=0 sem_alteracao=74 eventos=0 ignorados=0 erros=0
+01/12/2026 08:06:00 | WARNING | analyzer.py sem 'invalidar_cache'. Atualize o core/analyzer.py ou os dados podem ficar defasados após a sincronização.
+01/12/2026 08:06:00 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 0, 'incluir_canceladas': False} | notas filtradas=0 | total no banco=74
+01/12/2026 08:06:53 | INFO    | Diagnóstico gerado em C:\Dev\Dev-Python\10_analisador_nfe\dados\diagnostico.txt
+01/12/2026 08:07:28 | INFO    | Diagnóstico gerado em C:\Dev\Dev-Python\10_analisador_nfe\dados\diagnostico.txt
+01/12/2026 08:09:19 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 1, 'incluir_canceladas': False} | notas filtradas=74 | total no banco=74
+01/12/2026 08:28:46 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=95
+01/12/2026 08:28:46 | INFO    | Sincronização concluída em 0.06s | arquivos=95 novos=21 atualizados=0 sem_alteracao=74 eventos=0 ignorados=0 erros=0
+01/12/2026 08:28:46 | WARNING | analyzer.py sem 'invalidar_cache'. Atualize o core/analyzer.py ou os dados podem ficar defasados após a sincronização.
+01/12/2026 08:28:46 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 1, 'incluir_canceladas': False} | notas filtradas=95 | total no banco=95
+01/12/2026 08:30:04 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=114
+01/12/2026 08:30:04 | INFO    | Sincronização concluída em 0.08s | arquivos=114 novos=19 atualizados=0 sem_alteracao=95 eventos=0 ignorados=0 erros=0
+01/12/2026 08:30:04 | WARNING | analyzer.py sem 'invalidar_cache'. Atualize o core/analyzer.py ou os dados podem ficar defasados após a sincronização.
+01/12/2026 08:30:04 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 1, 'incluir_canceladas': False} | notas filtradas=114 | total no banco=114
+01/12/2026 08:30:10 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=114
+01/12/2026 08:30:10 | INFO    | Sincronização concluída em 0.04s | arquivos=114 novos=0 atualizados=0 sem_alteracao=114 eventos=0 ignorados=0 erros=0
+01/12/2026 08:30:10 | WARNING | analyzer.py sem 'invalidar_cache'. Atualize o core/analyzer.py ou os dados podem ficar defasados após a sincronização.
+01/12/2026 08:30:10 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 1, 'incluir_canceladas': False} | notas filtradas=114 | total no banco=114
+01/12/2026 08:30:27 | INFO    | PDF gerado: C:\Dev\Dev-Python\10_analisador_nfe\relatorios\relatorio_nfe_20261201_0830.pdf
+01/12/2026 08:32:01 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=154
+01/12/2026 08:32:01 | INFO    | Sincronização concluída em 0.10s | arquivos=154 novos=40 atualizados=0 sem_alteracao=114 eventos=0 ignorados=0 erros=0
+01/12/2026 08:32:01 | WARNING | analyzer.py sem 'invalidar_cache'. Atualize o core/analyzer.py ou os dados podem ficar defasados após a sincronização.
+01/12/2026 08:32:01 | DEBUG   | Filtros={'ano': None, 'mes': None, 'tipo': 1, 'incluir_canceladas': False} | notas filtradas=154 | total no banco=154
+01/12/2026 08:37:32 | INFO    | ======================================================================
+01/12/2026 08:37:32 | INFO    | Aplicação iniciada | Python 3.14.4 | PySide6 6.11.2 | pandas 3.0.6
+01/12/2026 08:37:32 | INFO    | CNPJ ativo: (vazio) | invalidar_cache: True
+01/12/2026 08:37:33 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': None, 'incluir_canceladas': False} | notas=154 | banco=154 | papel predominante=Não definido
+01/12/2026 08:37:42 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=154
+01/12/2026 08:37:42 | INFO    | Sincronização concluída em 0.08s | arquivos=154 novos=0 atualizados=0 sem_alteracao=154 eventos=0 ignorados=0 erros=0
+01/12/2026 08:37:42 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': None, 'incluir_canceladas': False} | notas=154 | banco=154 | papel predominante=Não definido
+01/12/2026 08:38:34 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': None, 'incluir_canceladas': False} | notas=154 | banco=154 | papel predominante=Compra
+01/12/2026 08:38:37 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=154
+01/12/2026 08:38:38 | INFO    | Sincronização concluída em 0.11s | arquivos=154 novos=0 atualizados=0 sem_alteracao=154 eventos=0 ignorados=0 erros=0
+01/12/2026 08:38:38 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': None, 'incluir_canceladas': False} | notas=154 | banco=154 | papel predominante=Compra
+01/12/2026 08:38:48 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': 'Compra', 'incluir_canceladas': False} | notas=154 | banco=154 | papel predominante=Compra
+01/12/2026 08:38:50 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=154
+01/12/2026 08:38:50 | INFO    | Sincronização concluída em 0.08s | arquivos=154 novos=0 atualizados=0 sem_alteracao=154 eventos=0 ignorados=0 erros=0
+01/12/2026 08:38:50 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': 'Compra', 'incluir_canceladas': False} | notas=154 | banco=154 | papel predominante=Compra
+01/12/2026 08:38:53 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': 'Venda', 'incluir_canceladas': False} | notas=0 | banco=154 | papel predominante=Não definido
+01/12/2026 08:38:53 | INFO    | Resultado vazio: Banco com 154 nota(s): 154 compra(s), 0 venda(s), 0 terceiro(s), 0 sem papel definido. O filtro atual não retornou nada porque não há notas de venda para este CNPJ — tente Compras ou Todas; notas canceladas/denegadas estão ocultas.
+01/12/2026 08:38:54 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=154
+01/12/2026 08:38:54 | INFO    | Sincronização concluída em 0.07s | arquivos=154 novos=0 atualizados=0 sem_alteracao=154 eventos=0 ignorados=0 erros=0
+01/12/2026 08:38:54 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': 'Venda', 'incluir_canceladas': False} | notas=0 | banco=154 | papel predominante=Não definido
+01/12/2026 08:38:54 | INFO    | Resultado vazio: Banco com 154 nota(s): 154 compra(s), 0 venda(s), 0 terceiro(s), 0 sem papel definido. O filtro atual não retornou nada porque não há notas de venda para este CNPJ — tente Compras ou Todas; notas canceladas/denegadas estão ocultas.
+01/12/2026 08:38:56 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': 'Compra', 'incluir_canceladas': False} | notas=154 | banco=154 | papel predominante=Compra
+01/12/2026 08:38:57 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=154
+01/12/2026 08:38:57 | INFO    | Sincronização concluída em 0.07s | arquivos=154 novos=0 atualizados=0 sem_alteracao=154 eventos=0 ignorados=0 erros=0
+01/12/2026 08:38:57 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': 'Compra', 'incluir_canceladas': False} | notas=154 | banco=154 | papel predominante=Compra
+01/12/2026 10:23:49 | INFO    | Atualização solicitada | pasta=C:\Dev\Dev-Python\10_analisador_nfe\XMLs | xmls=241
+01/12/2026 10:23:49 | INFO    | Sincronização concluída em 0.26s | arquivos=241 novos=87 atualizados=0 sem_alteracao=154 eventos=0 ignorados=0 erros=0
+01/12/2026 10:23:49 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': 'Compra', 'incluir_canceladas': False} | notas=241 | banco=241 | papel predominante=Compra
+01/12/2026 10:24:37 | INFO    | PDF gerado: C:\Dev\Dev-Python\10_analisador_nfe\relatorios\relatorio_nfe_compra_20261201_1024.pdf
+01/12/2026 11:05:48 | INFO    | ======================================================================
+01/12/2026 11:05:48 | INFO    | Aplicação iniciada | Python 3.14.4 | PySide6 6.11.2 | pandas 3.0.6
+01/12/2026 11:05:48 | INFO    | CNPJ ativo: 27930476000188 | invalidar_cache: True
+01/12/2026 11:05:49 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': None, 'incluir_canceladas': False} | notas=241 | banco=241 | papel predominante=Compra
+01/12/2026 13:38:08 | INFO    | ======================================================================
+01/12/2026 13:38:08 | INFO    | Aplicação iniciada | Python 3.14.4 | PySide6 6.11.2 | pandas 3.0.6
+01/12/2026 13:38:08 | INFO    | CNPJ ativo: 27930476000188 | invalidar_cache: True
+01/12/2026 13:38:09 | DEBUG   | Filtros={'ano': None, 'mes': None, 'papel': None, 'incluir_canceladas': False} | notas=241 | banco=241 | papel predominante=Compra

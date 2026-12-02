@@ -1,0 +1,12 @@
+analisador_nfe/
+├─ app.py                  # ← NOVO: interface PySide6
+├─ requirements.txt        # ← atualizado
+├─ core/                   # ← IDÊNTICO ao entregue antes
+│  ├─ config.py
+│  ├─ parser.py
+│  ├─ repository.py
+│  ├─ analyzer.py
+│  ├─ charts.py
+│  └─ reports.py
+├─ dados/
+└─ relatorios/

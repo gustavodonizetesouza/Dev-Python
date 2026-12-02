@@ -1254,3 +1254,244 @@ Traceback (most recent call last):
 pyodbc.InterfaceError: ('28000', "[28000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Login failed for user 'poly'. (18456) (SQLDriverConnect); [28000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Login failed for user 'poly'. (18456)")
 
 ============================================================
+[2026-11-26 15:14:14] Falha ao criar/verificar o schema do banco ativo.
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 877, in init_db
+    Database.criar_schema_para(cfg)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 855, in criar_schema_para
+    conn = Database._conectar(cfg)
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 760, in _conectar
+    return Database._conectar_sqlserver(cfg)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 797, in _conectar_sqlserver
+    return pyodbc.connect(conn_str, timeout=timeout)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pyodbc.OperationalError: ('08001', '[08001] [Microsoft][ODBC Driver 18 for SQL Server]TCP Provider: O tempo limite de espera foi atingido.\r\n (258) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 18 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 18 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to 4HVLF54\\SQLEXPRESS,1433. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. (258)')
+
+============================================================
+[2026-11-26 15:14:21] Falha ao conectar no banco 'GerenciadorTestePoly' (sqlserver, host=4HVLF54\SQLEXPRESS): ('08001', '[08001] [Microsoft][ODBC Driver 18 for SQL Server]TCP Provider: O tempo limite de espera foi atingido.\r\n (258) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 18 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 18 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to 4HVLF54\\SQLEXPRESS,1433. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. (258)')
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 728, in get_connection
+    conn = Database._conectar(cfg)
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 760, in _conectar
+    return Database._conectar_sqlserver(cfg)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 797, in _conectar_sqlserver
+    return pyodbc.connect(conn_str, timeout=timeout)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pyodbc.OperationalError: ('08001', '[08001] [Microsoft][ODBC Driver 18 for SQL Server]TCP Provider: O tempo limite de espera foi atingido.\r\n (258) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 18 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 18 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to 4HVLF54\\SQLEXPRESS,1433. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. (258)')
+
+============================================================
+[2026-11-26 16:16:03] Falha ao criar/verificar o schema do banco ativo.
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 877, in init_db
+    Database.criar_schema_para(cfg)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 855, in criar_schema_para
+    conn = Database._conectar(cfg)
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 760, in _conectar
+    return Database._conectar_sqlserver(cfg)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 797, in _conectar_sqlserver
+    return pyodbc.connect(conn_str, timeout=timeout)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pyodbc.OperationalError: ('08001', '[08001] [Microsoft][ODBC Driver 18 for SQL Server]TCP Provider: O tempo limite de espera foi atingido.\r\n (258) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 18 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 18 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to 4HVLF54\\SQLEXPRESS,1433. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. (258)')
+
+============================================================
+[2026-11-26 16:16:09] Falha ao conectar no banco 'GerenciadorTestePoly' (sqlserver, host=4HVLF54\SQLEXPRESS): ('08001', '[08001] [Microsoft][ODBC Driver 18 for SQL Server]TCP Provider: O tempo limite de espera foi atingido.\r\n (258) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 18 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 18 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to 4HVLF54\\SQLEXPRESS,1433. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. (258)')
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 728, in get_connection
+    conn = Database._conectar(cfg)
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 760, in _conectar
+    return Database._conectar_sqlserver(cfg)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 797, in _conectar_sqlserver
+    return pyodbc.connect(conn_str, timeout=timeout)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pyodbc.OperationalError: ('08001', '[08001] [Microsoft][ODBC Driver 18 for SQL Server]TCP Provider: O tempo limite de espera foi atingido.\r\n (258) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 18 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 18 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to 4HVLF54\\SQLEXPRESS,1433. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. (258)')
+
+============================================================
+[2026-11-27 10:05:31] Falha ao criar/verificar o schema do banco ativo.
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 877, in init_db
+    Database.criar_schema_para(cfg)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 858, in criar_schema_para
+    Database._criar_tabelas(cur, dialeto)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 886, in _criar_tabelas
+    Database._criar_tabelas_sqlserver(cur)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 1200, in _criar_tabelas_sqlserver
+    cur.execute("""
+    ~~~~~~~~~~~^^^^
+        CREATE TABLE ciclos (
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    """)
+    ^^^^
+pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Permissão CREATE TABLE negada no banco de dados 'GerenciadorTestePoly'. (262) (SQLExecDirectW)")
+
+============================================================
+[2026-11-27 10:05:31] Falha ao garantir o schema no banco 'GerenciadorTestePoly' (sqlserver). As tabelas podem não existir — verifique permissões (db_owner/db_ddladmin) e o erros.log.
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 743, in get_connection
+    Database._criar_tabelas(cur, dialeto)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 886, in _criar_tabelas
+    Database._criar_tabelas_sqlserver(cur)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 1200, in _criar_tabelas_sqlserver
+    cur.execute("""
+    ~~~~~~~~~~~^^^^
+        CREATE TABLE ciclos (
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    """)
+    ^^^^
+pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Permissão CREATE TABLE negada no banco de dados 'GerenciadorTestePoly'. (262) (SQLExecDirectW)")
+
+============================================================
+[2026-11-27 10:05:33] Falha ao garantir o schema no banco 'GerenciadorTestePoly' (sqlserver). As tabelas podem não existir — verifique permissões (db_owner/db_ddladmin) e o erros.log.
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 743, in get_connection
+    Database._criar_tabelas(cur, dialeto)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 886, in _criar_tabelas
+    Database._criar_tabelas_sqlserver(cur)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 1200, in _criar_tabelas_sqlserver
+    cur.execute("""
+    ~~~~~~~~~~~^^^^
+        CREATE TABLE ciclos (
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    """)
+    ^^^^
+pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Permissão CREATE TABLE negada no banco de dados 'GerenciadorTestePoly'. (262) (SQLExecDirectW)")
+
+============================================================
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\ui\casos_widget.py", line 56, in _carregar_tipos_no_combo
+    tipos = TipoTesteRepositorio.listar_nomes()
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\models.py", line 1266, in listar_nomes
+    return [t["nome"] for t in TipoTesteRepositorio.listar()]
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\models.py", line 1259, in listar
+    cur.execute("SELECT * FROM tipos_teste ORDER BY nome")
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 164, in execute
+    self._cur.execute(sql_final)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]A permissão SELECT foi negada no objeto 'tipos_teste', banco de dados 'GerenciadorTestePoly', esquema 'dbo'. (229) (SQLExecDirectW)")
+
+============================================================
+[2026-11-27 10:05:33] Falha ao garantir o schema no banco 'GerenciadorTestePoly' (sqlserver). As tabelas podem não existir — verifique permissões (db_owner/db_ddladmin) e o erros.log.
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 743, in get_connection
+    Database._criar_tabelas(cur, dialeto)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 886, in _criar_tabelas
+    Database._criar_tabelas_sqlserver(cur)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 1200, in _criar_tabelas_sqlserver
+    cur.execute("""
+    ~~~~~~~~~~~^^^^
+        CREATE TABLE ciclos (
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    """)
+    ^^^^
+pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Permissão CREATE TABLE negada no banco de dados 'GerenciadorTestePoly'. (262) (SQLExecDirectW)")
+
+============================================================
+[2026-11-27 10:05:33] Falha ao garantir o schema no banco 'GerenciadorTestePoly' (sqlserver). As tabelas podem não existir — verifique permissões (db_owner/db_ddladmin) e o erros.log.
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 743, in get_connection
+    Database._criar_tabelas(cur, dialeto)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 886, in _criar_tabelas
+    Database._criar_tabelas_sqlserver(cur)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 1200, in _criar_tabelas_sqlserver
+    cur.execute("""
+    ~~~~~~~~~~~^^^^
+        CREATE TABLE ciclos (
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    """)
+    ^^^^
+pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Permissão CREATE TABLE negada no banco de dados 'GerenciadorTestePoly'. (262) (SQLExecDirectW)")
+
+============================================================
+[2026-11-27 10:05:47] Falha ao criar/verificar o schema do banco ativo.
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 877, in init_db
+    Database.criar_schema_para(cfg)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 858, in criar_schema_para
+    Database._criar_tabelas(cur, dialeto)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 886, in _criar_tabelas
+    Database._criar_tabelas_sqlserver(cur)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 1200, in _criar_tabelas_sqlserver
+    cur.execute("""
+    ~~~~~~~~~~~^^^^
+        CREATE TABLE ciclos (
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    """)
+    ^^^^
+pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Permissão CREATE TABLE negada no banco de dados 'GerenciadorTestePoly'. (262) (SQLExecDirectW)")
+
+============================================================
+[2026-11-27 10:05:47] Falha ao garantir o schema no banco 'GerenciadorTestePoly' (sqlserver). As tabelas podem não existir — verifique permissões (db_owner/db_ddladmin) e o erros.log.
+Traceback (most recent call last):
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 743, in get_connection
+    Database._criar_tabelas(cur, dialeto)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 886, in _criar_tabelas
+    Database._criar_tabelas_sqlserver(cur)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Dev\Dev-Python\1_GerenciadorTestesQA\database\connection.py", line 1200, in _criar_tabelas_sqlserver
+    cur.execute("""
+    ~~~~~~~~~~~^^^^
+        CREATE TABLE ciclos (
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    """)
+    ^^^^
+pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Permissão CREATE TABLE negada no banco de dados 'GerenciadorTestePoly'. (262) (SQLExecDirectW)")
+
+============================================================
+2026-11-27 11:30:24,895 [ERROR] gerenciador: Não foi possível importar a MainWindow
+Traceback (most recent call last):
+  File "c:\Dev\Dev-Python\1_GerenciadorTestesQA\main.py", line 91, in main
+    from ui.main_window import MainWindow
+ImportError: cannot import name 'MainWindow' from 'ui.main_window' (C:\Dev\Dev-Python\1_GerenciadorTestesQA\ui\main_window.py). Did you mean: 'main_window'?
+2026-11-27 11:56:08,323 [ERROR] gerenciador: Falha não tratada:
+Traceback (most recent call last):
+  File "c:\Dev\Dev-Python\1_GerenciadorTestesQA\main.py", line 119, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "c:\Dev\Dev-Python\1_GerenciadorTestesQA\main.py", line 115, in main
+    return app.exec()
+           ~~~~~~~~^^
+KeyboardInterrupt
+
